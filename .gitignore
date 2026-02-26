@@ -5,3 +5,4 @@ __pycache__/
 downloads/
 outputs/
 output.mp3
+*.tmp
